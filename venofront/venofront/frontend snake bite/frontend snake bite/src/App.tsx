@@ -7,6 +7,7 @@ import AnalyticsDashboardPage from './pages/AnalyticsDashboardPage'
 import ImageTriagePage from './pages/ImageTriagePage'
 import FacilitiesPage from './pages/FacilitiesPage'
 import SOSEmergencyPage from './pages/SOSEmergencyPage'
+import GeoHeatMapPage from './pages/GeoHeatMapPage'
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
             <Route path="triage" element={<ImageTriagePage />} />
             <Route path="facilities" element={<FacilitiesPage />} />
             <Route path="sos" element={<SOSEmergencyPage />} />
+            <Route path="heatmap" element={<GeoHeatMapPage />} />
           </Route>
         </Routes>
       </LanguageProvider>

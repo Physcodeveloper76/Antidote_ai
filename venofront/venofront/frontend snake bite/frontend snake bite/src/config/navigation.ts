@@ -3,6 +3,7 @@ import {
   Camera,
   Hospital,
   LayoutDashboard,
+  Map,
   Siren,
 } from 'lucide-react'
 
@@ -14,6 +15,7 @@ export const NAV_ITEMS = [
   { to: '/triage', label: 'nav_triage' as TranslationKey, icon: Camera, end: false as const },
   { to: '/facilities', label: 'nav_facilities' as TranslationKey, icon: Hospital, end: false as const },
   { to: '/sos', label: 'nav_sos' as TranslationKey, icon: Siren, end: false as const },
+  { to: '/heatmap', label: 'nav_heatmap' as TranslationKey, icon: Map, end: false as const },
 ] as const
 
 export const PAGE_TITLES: Record<string, { kicker: TranslationKey; title: TranslationKey }> = {
@@ -36,5 +38,9 @@ export const PAGE_TITLES: Record<string, { kicker: TranslationKey; title: Transl
   '/sos': {
     kicker: 'page_sos_kicker',
     title: 'page_sos_title',
+  },
+  '/heatmap': {
+    kicker: 'page_heatmap_kicker',
+    title: 'page_heatmap_title',
   },
 }

@@ -8,6 +8,7 @@ import {
   Phone,
   Plus,
   Radio,
+  ShieldAlert,
   Trash2,
   UserPlus,
   Wifi,
@@ -284,6 +285,81 @@ export default function SOSEmergencyPage() {
                 {stat.label}
               </span>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── National Helplines Info Box ─────────────────────── */}
+      <section
+        className={`rounded-2xl border p-6 transition-all duration-300 ${
+          theme === 'dark'
+            ? 'border-amber-500/20 bg-amber-500/5 ring-1 ring-amber-500/10'
+            : 'border-amber-200 bg-amber-50 shadow-sm'
+        }`}
+      >
+        <div className="flex items-center gap-3 border-b border-amber-500/15 pb-4 mb-5">
+          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500/20">
+            <ShieldAlert className="h-5 w-5 text-amber-600" />
+          </div>
+          <div>
+            <h3 className="font-display text-lg font-black text-text-primary">National Emergency Helplines</h3>
+            <p className="text-[10px] font-black uppercase tracking-widest text-text-muted">Call immediately in case of wildlife emergency</p>
+          </div>
+        </div>
+
+        <div className="grid gap-4 sm:grid-cols-2">
+          {/* Forest Department Helpline */}
+          <div
+            className={`flex items-center gap-4 rounded-2xl p-4 ring-1 transition-all ${
+              theme === 'dark'
+                ? 'bg-surface-800/50 ring-white/5 hover:bg-surface-800/80'
+                : 'bg-white ring-slate-100 shadow-sm hover:shadow-md'
+            }`}
+          >
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-green-600 shadow-lg shadow-green-500/30">
+              <span className="text-xl">🌲</span>
+            </div>
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-black uppercase tracking-widest text-text-muted mb-0.5">Forest Department</p>
+              <p className="text-base font-black text-text-primary tabular-nums">1800-11-0088</p>
+              <span className="mt-1 inline-block rounded-full bg-green-500/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-green-700 ring-1 ring-green-500/20">
+                Toll Free · 24×7
+              </span>
+            </div>
+            <a
+              href="tel:18001100088"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-green-500/15 text-green-700 transition-all hover:bg-green-600 hover:text-white active:scale-90"
+              title="Call Forest Department Helpline"
+            >
+              <Phone className="h-4 w-4" />
+            </a>
+          </div>
+
+          {/* National Sarpamitra */}
+          <div
+            className={`flex items-center gap-4 rounded-2xl p-4 ring-1 transition-all ${
+              theme === 'dark'
+                ? 'bg-surface-800/50 ring-white/5 hover:bg-surface-800/80'
+                : 'bg-white ring-slate-100 shadow-sm hover:shadow-md'
+            }`}
+          >
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-red-600 shadow-lg shadow-red-500/30">
+              <span className="text-xl">🐍</span>
+            </div>
+            <div className="min-w-0 flex-1">
+              <p className="text-xs font-black uppercase tracking-widest text-text-muted mb-0.5">National Sarpamitra</p>
+              <p className="text-base font-black text-text-primary tabular-nums">9870404040</p>
+              <span className="mt-1 inline-block rounded-full bg-red-500/15 px-2 py-0.5 text-[9px] font-black uppercase tracking-wider text-red-700 ring-1 ring-red-500/20">
+                Snake Rescue · Emergency
+              </span>
+            </div>
+            <a
+              href="tel:9870404040"
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-red-500/15 text-red-700 transition-all hover:bg-red-600 hover:text-white active:scale-90"
+              title="Call National Sarpamitra"
+            >
+              <Phone className="h-4 w-4" />
+            </a>
           </div>
         </div>
       </section>

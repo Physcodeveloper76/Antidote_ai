@@ -6,6 +6,7 @@ export const translations = {
     nav_triage: "Image triage",
     nav_facilities: "Facilities",
     nav_sos: "SOS Alert",
+    nav_heatmap: "Geo Heat Map",
 
     // Page Metadata
     page_home_kicker: "Maharashtra pilot",
@@ -18,6 +19,8 @@ export const translations = {
     page_facilities_title: "Anti-venom & rabies PEP facilities",
     page_sos_kicker: "Emergency response",
     page_sos_title: "SOS Emergency Alert — One-tap panic with GPS",
+    page_heatmap_kicker: "Wildlife risk atlas",
+    page_heatmap_title: "Geo Heat Map — Snake & Monkey Bite Hotspots · Maharashtra",
 
     // Layout
     layout_app_name: "Antidote AI",
@@ -69,6 +72,7 @@ export const translations = {
     nav_triage: "इमेज ट्राइएज",
     nav_facilities: "सुविधाएं",
     nav_sos: "एसओएस अलर्ट",
+    nav_heatmap: "जियो हीट मैप",
 
     // Page Metadata
     page_home_kicker: "महाराष्ट्र पायलट",
@@ -81,6 +85,8 @@ export const translations = {
     page_facilities_title: "एंटी-वेनम और रेबीज पीईपी सुविधाएं",
     page_sos_kicker: "आपातकालीन स्थिति",
     page_sos_title: "एसओएस आपातकालीन अलर्ट — जीपीएस के साथ वन-टैप पैनिक",
+    page_heatmap_kicker: "वन्यजीव जोखिम एटलस",
+    page_heatmap_title: "जियो हीट मैप — सांप और बंदर के काटने के हॉटस्पॉट · महाराष्ट्र",
 
     // Layout
     layout_app_name: "एंटीडोट एआई",
@@ -132,6 +138,7 @@ export const translations = {
     nav_triage: "प्रतिमा ट्राइएज",
     nav_facilities: "सुविधा",
     nav_sos: "SOS इशारा",
+    nav_heatmap: "जिओ हीट मॅप",
 
     // Page Metadata
     page_home_kicker: "महाराष्ट्र पायलट",
@@ -144,6 +151,8 @@ export const translations = {
     page_facilities_title: "अँटी-व्हेनम आणि रेबीज PEP सुविधा",
     page_sos_kicker: "तातडीची प्रतिक्रिया",
     page_sos_title: "SOS आणीबाणी इशारा — GPS सह वन-टॅप पॅनीक",
+    page_heatmap_kicker: "वन्यजीव धोका नकाशा",
+    page_heatmap_title: "जिओ हीट मॅप — साप आणि माकड चावा हॉटस्पॉट · महाराष्ट्र",
 
     // Layout
     layout_app_name: "अँटीडोट AI",

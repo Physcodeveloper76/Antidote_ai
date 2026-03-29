@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", ui-serif, Georgia, serif;
+
+  /* Theme-aware semantic colors mapped from CSS variables */
+  --color-surface-950: var(--surface-950);
+  --color-surface-900: var(--surface-900);
+  --color-surface-850: var(--surface-850);
+  --color-surface-800: var(--surface-800);
+  --color-surface-700: var(--surface-700);
+  
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+
+  --color-accent: #0d9488;
+  --color-accent-muted: #14b8a6;
+  --color-alert: #f59e0b;
+  --color-danger: #ef4444;
+  --color-snake: #10b981;
+  --color-monkey: #8b5cf6;
+}
+
+:root {
+  /* Default Dark Mode (Antidote AI Signature) */
+  --surface-950: #0a0a0a;
+  --surface-900: #121a22;
+  --surface-850: #182129;
+  --surface-800: #1e2936;
+  --surface-700: #2a3544;
+  
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8; /* slate-400 */
+  --text-muted: #64748b;    /* slate-500 */
+}
+
+.light {
+  /* Professional Medical Light Mode — Optimized Contrast */
+  --surface-950: #ffffff;
+  --surface-900: #f8fafc;
+  --surface-850: #f1f5f9;
+  --surface-800: #e2e8f0;
+  --surface-700: #cbd5e1;
+  
+  --text-primary: #0f172a; /* slate-900 */
+  --text-secondary: #334155; /* slate-700 (Much darker for visibility) */
+  --text-muted: #475569;    /* slate-600 */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--surface-950);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#root {
+  min-height: 100dvh;
+}
+
+@keyframes pulse-risk {
+  0% { transform: scale(0.95); opacity: 0.7; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(0.95); opacity: 0.7; }
+}
+
+.animate-pulse-risk {
+  animation: pulse-risk 3s ease-in-out infinite;
+}

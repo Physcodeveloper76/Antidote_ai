@@ -125,7 +125,7 @@ export function BiteGuardLanding() {
                 {t('btnFindHospital')}
               </Link>
               <Link
-                to="/facilities"
+                to="/sos"
                 className={`inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border px-8 py-3 text-sm font-bold transition-all duration-300 active:scale-[0.98] sm:w-auto ${
                   theme === 'dark'
                     ? 'border-red-500/30 bg-red-950/40 text-red-200 hover:bg-red-950/60'
